@@ -2,7 +2,7 @@
 /*
   Plugin Name: Editor Cleanup For Elementor [ecfe]
   Description: mu-plugin automatically installed by Editor CLeanup For Elementor
-  Version: 0.0.1
+  Version: 0.0.2
   Plugin URI: https://freesoul-deactivate-plugins.com/
   Author: Jose Mortellaro
   Author URI: https://josemortellaro.com/
@@ -10,7 +10,7 @@
 */
 
 defined( 'ABSPATH' ) || exit; // Exit if accessed directly
-define( 'FDP_ECFE_MU_VERSION','0.0.1' );
+define( 'FDP_ECFE_MU_VERSION','0.0.2' );
 
 if( isset( $_GET['action'] ) && 'elementor' === $_GET['action'] ){
   add_filter( 'fdp_backend_plugins',function( $plugins ){

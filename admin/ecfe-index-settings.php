@@ -44,15 +44,6 @@ $kses = array( 'a' => array( 'href' => array(),'class' => array() ) );
   font-family: dashicons;
   margin-left: -20px;
   font-size: 40px;
-  animation: fdp_rotation 5s infinite linear
-}
-@keyframes fdp_rotation {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(359deg);
-  }
 }
 </style>
 <h2><?php esc_html_e( 'Editor Cleanup For Elementor.','editor-cleanup-for-elementor' ); ?></h2>
