@@ -36,3 +36,10 @@ function eos_dp_ecfe_elementor_not_active(){
   </div>
   <?php
 }
+
+//It adds a warning to the action links in the plugins page
+add_filter( "plugin_action_links_editor-cleanup-for-elementor/editor-cleanup-for-elementor.php",function( $links ) {
+    $settings_link = '<span class="fdp-not-active" style="color:red">'.esc_html__( 'Elementor must be active!','editor-cleanup-for-elementor' ).'</span>';
+    array_push( $links, $settings_link );
+  	return $links;
+} );

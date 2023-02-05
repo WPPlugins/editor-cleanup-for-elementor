@@ -1,12 +1,12 @@
 === Editor Cleanup For Elementor: clean up and solve plugin conflicts with the Elementor editor ===
 Contributors: giuse
 Requires at least: 4.6
-Tested up to: 6.0
-Stable tag: 0.0.2
+Tested up to: 6.1
+Stable tag: 0.0.3
 Requires PHP: 5.6
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
-Tags:  cleanup, elementor, performance, debugging, conflicts
+Tags:  cleanup, elementor editor, performance, debugging, conflicts
 
 
 FDP add-on to clean up the editor of Elementor. The Elementor editor will be faster and without conflicts with other plugins.
@@ -45,6 +45,9 @@ For any question or if something doesn't work, don't hesitate to open a thread o
 
 
 == Changelog ==
+
+= 0.0.3 =
+*Added: warning in the plugins page if Freesoul Deactivate Pluugins and/or Elementor are not active
 
 = 0.0.2 =
 *Removed: animation of the gear below the button Editor Loading Cleanup in the settings page
