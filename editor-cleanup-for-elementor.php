@@ -6,7 +6,7 @@ Author: Jose Mortellaro
 Author URI: https://josemortellaro.com/
 Text Domain: editor-cleanup-for-elementor
 Domain Path: /languages/
-Version: 0.0.3
+Version: 0.0.4
 */
 /*  This program is free software; you can redistribute it and/or modify
 it under the terms of the GNU General Public License as published by
@@ -19,14 +19,14 @@ GNU General Public License for more details.
 */
 defined( 'ABSPATH' ) || exit; // Exit if accessed directly
 
-define( 'FDP_ECFE_PLUGIN_VERSION','0.0.1' );
+define( 'FDP_ECFE_PLUGIN_VERSION','0.0.4' );
 
 if( is_admin() ){
   define( 'FDP_ECFE_PLUGIN_DIR', untrailingslashit( dirname( __FILE__ ) ) );
   add_action( 'plugins_loaded',function(){
     define( 'FDP_ECFE_PLUGINS_DIR', untrailingslashit( dirname( __DIR__ ) ) );
     if( defined( 'EOS_DP_VERSION' ) && defined( 'EOS_DP_PLUGIN_DIR' ) && defined( 'ELEMENTOR__FILE__' ) ){
-      if( version_compare( '1.8.9.0.1',EOS_DP_VERSION ) < 0 ){
+      if( version_compare( '1.9.4.2',EOS_DP_VERSION ) < 0 ){
         define( 'FDP_ELEMENTOR_PLUGIN_FILE', untrailingslashit( plugin_basename( ELEMENTOR__FILE__ ) ) );
         define( 'FDP_ECFE_PLUGIN_FILE', untrailingslashit( plugin_basename( __FILE__ ) ) );
         define( 'FDP_ECFE_PLUGIN_URL', untrailingslashit( plugins_url( '', __FILE__ ) ) );
