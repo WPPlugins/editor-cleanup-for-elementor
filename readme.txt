@@ -1,8 +1,8 @@
 === Editor Cleanup For Elementor: clean up and solve plugin conflicts with the Elementor editor ===
 Contributors: giuse
 Requires at least: 4.6
-Tested up to: 6.4
-Stable tag: 0.0.5
+Tested up to: 7.2
+Stable tag: 0.0.6
 Requires PHP: 5.6
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -39,12 +39,23 @@ Both Freesoul Deactivate Plugins and Elementor must be installed and active, in 
 * <a href="https://wordpress.org/plugins/editor-cleanup-for-divi-builder/">Editor Cleanup For Divi Builder</a>
 * <a href="https://wordpress.org/plugins/editor-cleanup-for-flatsome/">Editor Cleanup For Flatsome</a>
 
+
+== Backend Speed Optimization ==
+
+Professional backend tuning for a smoother, faster WordPress admin.
+Read <a href="https://josemortellaro.com/backend-speed-optimization/">Backend Speed Optimization</a> for more information.
+
+
 == Help ==
 For any question or if something doesn't work, don't hesitate to open a thread on the <a href="https://wordpress.org/support/plugin/editor-cleanup-for-elementor/">support forum</a>.
 
+Please, before posting enable the debugging in wp-config.php. Need a step-by-step guide? Read <a href="https://freesoul-deactivate-plugins.com/how-to-enable-debugging-in-wordpress-a-step-by-step-guide/">this detailed tutorial</a> on <a href="https://freesoul-deactivate-plugins.com/how-to-enable-debugging-in-wordpress-a-step-by-step-guide/">how to enable debugging in WordPress</a> to learn more.
 
 
 == Changelog ==
+
+= 0.0.6 =
+*Fix: Editor loading cleanup not working if FDP PRO is not active
 
 = 0.0.5 =
 *Fix: Settings not saving (need FDP v. 2.1.7)
